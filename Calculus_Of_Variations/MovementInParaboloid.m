@@ -43,7 +43,7 @@ y_sol = r_out .* sin(phi_out);
 z_sol = r_out.^2;
 
 hold on;
-% plot3(x_sol, y_sol, z_sol, 'r', 'LineWidth', 2);
+% plot3(x_sol, y_sol, z_sol, 'r', 'LineWidth', 1);
 grid on;
 
 % Plot a Paraboloid  

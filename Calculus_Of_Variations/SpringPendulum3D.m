@@ -14,7 +14,7 @@ th0 = pi/6;
 phi0= pi/4;
 dr0 = 1;
 dth0 = 2;
-dphi0 = 2;
+dphi0 = 3;
 
 % --- Hamiltonian initial conditions ---
 qr_0 = r0;
@@ -55,7 +55,7 @@ hold on;
 plot3(0, 0, 0, 'ro', 'MarkerSize', 8, 'MarkerFaceColor', 'r');
 legend('Mass Trajectory', 'Pivot Point (V=0)');
 
-% figure;
+figure;
 comet3(x, y, z);
 grid on;
 title('Trajectory of Sping Pendulum');
