@@ -11,4 +11,4 @@ Currently this repo contains 2 main projects:
 
 2.  Calculus_Of_Variations
 
-    - This repository contains 6 Variational Calculus ranging from **Classical Mechanics, Aerodynamics and Optics to the Theory of General Relativity**.
+    - This repository contains 6 Variational Calculus problems ranging from **Classical Mechanics, Aerodynamics and Optics to the Theory of General Relativity**.
