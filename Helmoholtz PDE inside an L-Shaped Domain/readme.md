@@ -148,4 +148,4 @@ Open [`Main.jl`](./Main.jl) to adjust simulation parameters or toggle between so
 After a successful run, the terminal prints assembly/solve timings and convergence diagnostics, and `GLMakie` opens three interactive visualization windows:
 1. **Meshed L-Shaped Domain** (`PlotDomain`) — 2D plot of all physical mesh nodes.
 2. **Overlapping Subdomains** (`PlotDomainOverlaps`) — 3-panel plot highlighting each of the three subdomains and its overlap region.
-3. **Wave Propagation Animation** (`PlotSolutionAnimation`) — 3D surface animation of the time-harmonic solution $\operatorname{Re}\!\left(u(x, y)e^{i\omega t}\right)$ over one full period.
+3. **Wave Propagation Animation** (`PlotSolutionAnimation`) — 3D surface animation of the time-harmonic solution $\mathrm{Re}\!\left(u(x, y)e^{i\omega t}\right)$ over one full period.
